@@ -8,6 +8,6 @@
     * Effects can be directed at followers, players, or either
     * Support for buffing follower stats, dealing damage, and healing
     * Triggered effects (Fanfare, on Follower ETB, Strike, and Clash)
-    * A filter system, allowing for Effects that only affect or target followers that meet a certain criteria.    
+    * A filter system, allowing for effects that only affect or target followers that meet a certain criteria.    
     * Automatic card text generation
     
