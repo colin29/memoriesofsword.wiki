@@ -1,6 +1,6 @@
-# Development Milestone 0.5
+## Development Milestone 0.5
 
-## Features
+# Features
 * A clean and accessible UI
 * All card types: Follower, Amulet, and Spell card
 * Follower Combat (with Rush and Storm)
